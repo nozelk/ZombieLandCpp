@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/pictures">
+        <file>bolnica.png</file>
+        <file>bullet.png</file>
+        <file>Coins_1.gif</file>
+        <file>Flamenck.png</file>
+        <file>Forest2.png</file>
+        <file>Smajli.png</file>
+        <file>heal.png</file>
+        <file>ArrowUp_1.png</file>
+        <file>BuyBuilding_1.png</file>
+        <file>bosse.png</file>
+        <file>coins2.png</file>
+        <file>iteamh.png</file>
+    </qresource>
+</RCC>
